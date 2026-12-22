@@ -6,11 +6,36 @@
 
 </div>
 
+<div align="center">
+
+⋆｡‧˚ʚ♡ɞ˚‧｡⋆
+
+</div>
+
 ## ₊˚⊹♡ about me
 
 - ˚ʚ♡ɞ˚ multimedia student who likes making things that feel nice to use
 - ˚ʚ♡ɞ˚ into game dev, level design and chaotic cozy d&d tools
 - ˚ʚ♡ɞ˚ coding on vibes, tea, and nat 20s
+
+<details>
+<summary>˚ʚ♡ɞ˚ open my character sheet</summary>
+
+| stat | value |
+|---|---|
+| class | cozy code bard |
+| alignment | chaotic cute |
+| weapon | a very pink keyboard |
+| potion | tea |
+| favourite roll | nat 20 |
+
+</details>
+
+<div align="center">
+
+⋆｡‧˚ʚ♡ɞ˚‧｡⋆
+
+</div>
 
 ## ˖ ݁𖥔 my spellbook
 
@@ -34,3 +59,5 @@
 *thanks for stopping by*
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc2d4,100:ff8fab&height=120&section=footer" width="100%" alt="" />
