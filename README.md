@@ -1,48 +1,36 @@
 <div align="center">
 
-### 🌸 welcome to kirsch-blush's digital sandbox ₊˚⊹♡
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffc2d4,100:ff8fab&height=180&section=header&text=Kirschy&fontSize=50&fontColor=ffffff&fontAlignY=35" width="100%" alt="Kirschy" />
 
-*a cozy little corner of the internet for cute personal apps, d&d tools, and messy experiments* 🧸🎲
+### ˖ ݁𖥔 brewing cute apps & rolling for initiative ₊˚⊹♡
 
-![Profile Views](https://komarev.com)
-![Vibe](https://shields.io)
-![Quest](https://shields.io)
+</div>
 
----
+## ₊˚⊹♡ about me
 
-### 🌷 about me
+- ˚ʚ♡ɞ˚ multimedia student who likes making things that feel nice to use
+- ˚ʚ♡ɞ˚ into game dev, level design and chaotic cozy d&d tools
+- ˚ʚ♡ɞ˚ coding on vibes, tea, and nat 20s
 
-- 🍓 **currently:** building cute apps for myself and tinkering with d&d side projects
-- 🎲 **dnd alignment:** chaotic cozy (mostly here for the snacks, lore, and pretty dice)
-- 🎀 **status:** making random tools just to see if i can
+## ˖ ݁𖥔 my spellbook
 
----
+<div align="center">
 
-### 🧁 in the lab right now
+![Unity](https://img.shields.io/badge/Unity-ffb3c6?style=for-the-badge)
+![C#](https://img.shields.io/badge/C%23-ff8fab?style=for-the-badge)
+![JavaScript](https://img.shields.io/badge/JavaScript-ffc2d4?style=for-the-badge)
+![Vue.js](https://img.shields.io/badge/Vue.js-fb6f92?style=for-the-badge)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-ffb3c6?style=for-the-badge)
+![PHP](https://img.shields.io/badge/PHP-ff8fab?style=for-the-badge)
+![WordPress](https://img.shields.io/badge/WordPress-ffc2d4?style=for-the-badge)
+![Blender](https://img.shields.io/badge/Blender-fb6f92?style=for-the-badge)
 
-- ✨ **cute apps:** experimenting with **[insert language/framework, e.g., JavaScript, React, Python]** for daily life & aesthetics
-- 📜 **dnd corner:** brewing up character trackers, random generators, and campaign helpers
-- 🐾 **playground:** collecting tiny code snippets and weekend mini-projects
+</div>
 
----
+<div align="center">
 
-### 🩰 little tools & toys
+⋆｡‧˚ʚ♡ɞ˚‧｡⋆
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![Python](https://shields.io)
-![Git](https://shields.io)
-
----
-
-### 🍓 cute github stats
-
-<img height="165em" src="https://vercel.app" />
-<img height="165em" src="https://vercel.app" />
-
----
-
-*thanks for stopping by! grab a tea, roll for initiative, and look around* 🍵🐇
+*thanks for stopping by*
 
 </div>
